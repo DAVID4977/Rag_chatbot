@@ -1,0 +1,65 @@
+# =======================
+# Python
+# =======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# =======================
+# Virtual Environments
+# =======================
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# =======================
+# Secrets & API Keys
+# =======================
+.env
+*.env
+config_local.py
+secrets.py
+
+# =======================
+# IDE & Editor
+# =======================
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# =======================
+# FAISS Index Files
+# =======================
+*.faiss
+*.index
+faiss_store/
+
+# =======================
+# Logs & Temp
+# =======================
+*.log
+*.tmp
+/tmp/
+
+# =======================
+# OS Files
+# =======================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =======================
+# Documents (optional - remove if you want PDFs in repo)
+# =======================
+# docs/*.pdf
+# chatbot _withrag/documents/*.pdf
